@@ -1,0 +1,11 @@
+customer_id,gender,age,tenure,monthly_charges,contract_type,num_services,churn
+1,M,34,12,29.99,month-to-month,2,0
+2,F,45,24,49.99,one_year,3,0
+3,F,23,3,19.99,month-to-month,1,1
+4,M,52,48,79.99,two_year,4,0
+5,M,31,6,24.99,month-to-month,2,1
+6,F,28,1,9.99,month-to-month,1,1
+7,F,40,36,59.99,one_year,3,0
+8,M,22,2,14.99,month-to-month,1,1
+9,F,37,18,39.99,one_year,2,0
+10,M,29,8,27.99,month-to-month,2,1
